@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090909" />
+  <meta name="description" content="BRABHIK INFRA – Infra & Design, Patna. 2D plans, 3D elevation, structural design coordination, interiors, estimation and construction consultancy." />
+  <meta property="og:title" content="BRABHIK INFRA – Infra & Design" />
+  <meta property="og:description" content="Building Dreams. Designing Better. Premium architecture, planning and construction consultancy in Patna." />
+  <title>BRABHIK INFRA – Infra & Design | Patna</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#090909;--panel:#121212;--panel2:#191919;--gold:#d7ad5b;--gold2:#f3d28a;--white:#f5f1e8;--muted:#aaa49a;--line:rgba(215,173,91,.22);--max:1180px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:82px}
+    body{background:var(--bg);color:var(--white);font-family:"DM Sans",sans-serif;line-height:1.65;overflow-x:hidden}
+    a{color:inherit;text-decoration:none} button{font:inherit}
+    .container{width:min(var(--max),calc(100% - 40px));margin:auto}
+    .gold{color:var(--gold2)} .eyebrow{color:var(--gold);font-size:.76rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700}
+    h1,h2,h3{font-family:"Playfair Display",serif;line-height:1.12}
+    h2{font-size:clamp(2rem,4vw,3.2rem);margin:10px 0 16px}
+    .section{padding:96px 0;position:relative}
+    .section-head{max-width:690px;margin-bottom:42px}
+    .section-head p,.muted{color:var(--muted)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 22px;border:1px solid var(--gold);border-radius:3px;font-weight:700;transition:.3s;cursor:pointer}
+    .btn-primary{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#17120a;border-color:transparent}
+    .btn:hover{transform:translateY(-3px);box-shadow:0 12px 30px #d7ad5b25}
+    .btn-outline:hover{background:#d7ad5b18}
+    header{height:78px;position:fixed;inset:0 0 auto;z-index:1000;background:#090909df;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff12}
+    .nav{height:100%;display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.06em}
+    .brand-mark{width:39px;height:39px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-family:"Playfair Display";font-size:1.25rem;transform:rotate(45deg)}
+    .brand-mark span{transform:rotate(-45deg)}
+    .brand small{display:block;font-size:.57rem;letter-spacing:.24em;color:var(--gold);font-weight:500}
+    .nav-links{display:flex;gap:25px;align-items:center;font-size:.88rem;color:#ddd}
+    .nav-links a{transition:.25s}.nav-links a:hover{color:var(--gold2)}
+    .menu-btn{display:none;background:none;border:1px solid var(--line);color:var(--gold);padding:7px 10px;font-size:1.2rem}
+    .hero{min-height:760px;padding:150px 0 90px;display:flex;align-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 75% 45%,#9a6e2927,transparent 42%),linear-gradient(110deg,#090909 35%,#14110c 100%)}
+    .hero:after{content:"";position:absolute;width:480px;height:480px;border:1px solid #d7ad5b24;border-radius:50%;right:-120px;top:120px;box-shadow:0 0 0 45px #d7ad5b08,0 0 0 90px #d7ad5b05}
+    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:45px;align-items:center;position:relative;z-index:1}
+    .hero h1{font-size:clamp(3.2rem,7vw,6.2rem);letter-spacing:-.04em;margin:18px 0}
+    .hero h1 span{display:block;color:var(--gold2)}
+    .hero-copy{font-size:1.08rem;color:#c0b9ae;max-width:580px;margin-bottom:28px}
+    .hero-actions{display:flex;gap:13px;flex-wrap:wrap}
+    .hero-visual{height:440px;position:relative;display:grid;place-items:center}
+    .hero-visual img{width:100%;height:100%;object-fit:cover;opacity:.78;mask-image:linear-gradient(90deg,transparent,#000 18%,#000 80%,transparent);filter:contrast(1.08)}
+    .hero-stamp{position:absolute;right:8px;bottom:25px;border:1px solid var(--gold);padding:17px 22px;background:#0b0b0bd9;backdrop-filter:blur(8px)}
+    .hero-stamp strong{display:block;color:var(--gold2);font-family:"Playfair Display";font-size:1.8rem}
+    .stats{display:flex;gap:34px;margin-top:45px;flex-wrap:wrap}
+    .stats strong{display:block;color:var(--gold2);font:700 1.55rem "Playfair Display"}
+    .stats span{font-size:.78rem;color:var(--muted)}
+    .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:65px;align-items:center}
+    .about-art{min-height:430px;background:linear-gradient(145deg,#292116,#111);border:1px solid var(--line);position:relative;overflow:hidden;display:grid;place-items:center}
+    .about-art:before,.about-art:after{content:"";position:absolute;border:1px solid #d7ad5b55;transform:rotate(35deg)}
+    .about-art:before{width:260px;height:360px}.about-art:after{width:200px;height:300px}
+    .about-art .monogram{font:800 7rem "Playfair Display";color:#d7ad5b;z-index:1;text-shadow:0 10px 40px #000}
+    .about-copy p{color:var(--muted);margin:14px 0}
+    .founder-strip{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+    .founder-strip span{padding:10px 14px;border:1px solid var(--line);color:#e8d4ac;font-size:.9rem}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:linear-gradient(145deg,#171717,#101010);border:1px solid #ffffff12;padding:27px;transition:.35s;position:relative;overflow:hidden}
+    .card:before{content:"";position:absolute;inset:auto 0 0;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);transform:scaleX(0);transition:.35s}
+    .card:hover{transform:translateY(-7px);border-color:var(--line)}.card:hover:before{transform:scaleX(1)}
+    .card-icon{font-size:1.8rem;color:var(--gold);margin-bottom:16px}.card h3{font-size:1.35rem;margin-bottom:10px}.card p{color:var(--muted);font-size:.92rem}
+    .dark-band{background:linear-gradient(110deg,#17130d,#101010);border-block:1px solid var(--line)}
+    .why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+    .why-item{padding:24px 18px;border-left:2px solid var(--gold);background:#ffffff06}
+    .why-item strong{display:block;font-family:"Playfair Display";font-size:1.2rem;margin-bottom:8px}.why-item p{font-size:.88rem;color:var(--muted)}
+    /* Interactive 3D viewer */
+    .viewer-wrap{background:linear-gradient(145deg,#171717,#0d0d0d);border:1px solid var(--line);padding:18px;box-shadow:0 25px 70px #0008}
+    .viewer-toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:5px 4px 16px}
+    .model-tabs{display:flex;gap:8px;flex-wrap:wrap}
+    .tab,.tool-btn{background:#202020;border:1px solid #ffffff1c;color:#ddd;padding:9px 13px;cursor:pointer;transition:.2s;font-size:.84rem}
+    .tab.active,.tab:hover,.tool-btn:hover{border-color:var(--gold);color:var(--gold2);background:#d7ad5b12}
+    .viewer-stage{height:500px;position:relative;background:radial-gradient(ellipse at 50% 55%,#5a482b45,transparent 58%),linear-gradient(#111,#090909);overflow:hidden;border:1px solid #ffffff10}
+    #building3d{width:100%;height:100%;display:block;touch-action:none}
+    .viewer-hint{position:absolute;left:17px;bottom:14px;color:#bdb5a8;font-size:.76rem;background:#080808a8;padding:7px 10px;pointer-events:none}
+    .viewer-controls{position:absolute;right:14px;bottom:14px;display:flex;gap:7px;flex-wrap:wrap;justify-content:flex-end}
+    .viewer-note{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:15px 4px 2px;color:var(--muted);font-size:.83rem}
+    .viewer-note strong{color:var(--gold2)}
+    .process{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:step}
+    .process-item{border-top:1px solid var(--line);padding:22px 10px 10px 0;counter-increment:step}
+    .process-item:before{content:"0" counter(step);color:var(--gold);font:700 1.6rem "Playfair Display";display:block;margin-bottom:15px}
+    .process-item h3{font-size:1.25rem;margin-bottom:8px}.process-item p{color:var(--muted);font-size:.9rem}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .project{height:260px;position:relative;overflow:hidden;border:1px solid #ffffff18;background:#191919}
+    .project img{width:100%;height:100%;object-fit:cover;transition:transform .7s;filter:brightness(.76)}
+    .project:hover img{transform:scale(1.08);filter:brightness(.95)}
+    .project-label{position:absolute;inset:auto 0 0;padding:35px 18px 16px;background:linear-gradient(transparent,#000d);font-weight:700}
+    .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:45px}
+    .contact-info p{color:var(--muted);margin:12px 0 22px}
+    .contact-line{padding:15px 0;border-bottom:1px solid #ffffff16}.contact-line small{display:block;color:var(--gold);letter-spacing:.12em;text-transform:uppercase;font-size:.7rem}.contact-line a,.contact-line span{font-weight:600}
+    .contact-panel{padding:28px;background:#151515;border:1px solid var(--line)}
+    .contact-panel h3{font-size:1.65rem;margin-bottom:12px}
+    .contact-panel p{color:var(--muted);margin-bottom:20px}
+    footer{padding:28px 0;border-top:1px solid #ffffff16;color:var(--muted);font-size:.84rem}
+    .footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .whatsapp-float{position:fixed;right:20px;bottom:20px;z-index:900;background:#1fae61;color:white;border-radius:50px;padding:13px 18px;font-weight:700;box-shadow:0 10px 30px #0008}
+    .reveal{opacity:0;transform:translateY(25px);transition:opacity .8s ease,transform .8s ease}.reveal.visible{opacity:1;transform:none}
+    .delay-1{transition-delay:.12s}.delay-2{transition-delay:.22s}.delay-3{transition-delay:.32s}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+    .hero-stamp{animation:float 5s ease-in-out infinite}
+    @media(max-width:900px){.nav-links{gap:14px;font-size:.8rem}.hero-grid{grid-template-columns:1fr}.hero{min-height:auto}.hero-visual{height:330px}.about-grid,.contact-grid{grid-template-columns:1fr;gap:35px}.cards{grid-template-columns:repeat(2,1fr)}.why-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:650px){.container{width:min(100% - 30px,var(--max))}.section{padding:70px 0}header{height:70px}.menu-btn{display:block}.nav-links{display:none;position:absolute;top:70px;left:0;right:0;background:#0d0d0d;border-bottom:1px solid var(--line);padding:18px 22px;flex-direction:column;align-items:flex-start}.nav-links.open{display:flex}.nav-links a{font-size:.95rem;padding:4px 0}.nav .btn{display:none}.hero{padding:125px 0 65px}.hero h1{font-size:3.3rem}.hero-visual{height:260px}.stats{gap:20px}.cards,.gallery{grid-template-columns:1fr}.why-grid{grid-template-columns:1fr 1fr}.viewer-wrap{padding:10px}.viewer-stage{height:390px}.viewer-toolbar{align-items:flex-start}.viewer-controls{left:10px;right:10px}.viewer-hint{bottom:58px}.process{grid-template-columns:1fr 1fr}.about-art{min-height:300px}.about-art .monogram{font-size:5rem}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="#home" aria-label="BRABHIK INFRA home"><div class="brand-mark"><span>BI</span></div><div>BRABHIK INFRA<small>INFRA &amp; DESIGN</small></div></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#viewer">3D Viewer</a><a href="#projects">Projects</a><a href="#why">Why Us</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-primary" href="#contact">Get a Quote</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div class="reveal visible">
+      <div class="eyebrow">Patna, Bihar · Infra &amp; Design</div>
+      <h1>BRABHIK <span>INFRA.</span></h1>
+      <p class="hero-copy">Building Dreams. Designing Better. Thoughtful planning, modern design and dependable project support for your next construction journey.</p>
+      <div class="hero-actions"><a class="btn btn-primary" href="#services">Explore Services <span>↗</span></a><a class="btn btn-outline" href="#viewer">Explore 3D Models</a></div>
+      <div class="stats"><div><strong>3–5 Years</strong><span>Experience</span></div><div><strong>Patna</strong><span>Based in Bihar</span></div><div><strong>End-to-End</strong><span>Project Support</span></div></div>
+    </div>
+    <div class="hero-visual reveal delay-2">
+      <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85" alt="Modern architectural house exterior">
+      <div class="hero-stamp"><strong>BI</strong><span>Design with purpose.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="container about-grid">
+    <div class="about-art reveal"><div class="monogram">BI</div></div>
+    <div class="about-copy reveal delay-1">
+      <div class="eyebrow">Who We Are</div><h2>Ideas into <span class="gold">spaces.</span><br>Plans into reality.</h2>
+      <p><strong>BRABHIK INFRA – Infra &amp; Design</strong> is a Patna-based design and construction consultancy initiative focused on practical planning, thoughtful aesthetics and coordinated project support.</p>
+      <p>From an initial house plan to 3D elevation, estimation and on-site coordination, we help clients understand the next step of their building project with clarity.</p>
+      <div class="founder-strip"><span>Founders: <strong>Brajesh &amp; Abhishek</strong></span><span>Experience: <strong>3–5 Years</strong></span><span>Location: <strong>Patna, Bihar</strong></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section dark-band" id="services">
+  <div class="container">
+    <div class="section-head reveal"><div class="eyebrow">What We Do</div><h2>Our <span class="gold">Services</span></h2><p>Practical design and planning support to help move your project forward with confidence.</p></div>
+    <div class="cards">
+      <article class="card reveal"><div class="card-icon">⌂</div><h3>2D House Plans</h3><p>Functional floor plans designed around plot dimensions, lifestyle and space requirements.</p></article>
+      <article class="card reveal delay-1"><div class="card-icon">▧</div><h3>3D Design &amp; Elevation</h3><p>Exterior concepts and visual presentations to help you preview the look of your building.</p></article>
+      <article class="card reveal delay-2"><div class="card-icon">⌗</div><h3>Structural Design Coordination</h3><p>Coordination and consultation with qualified professionals for project-specific structural requirements.</p></article>
+      <article class="card reveal"><div class="card-icon">✧</div><h3>Interior Design</h3><p>Interior layout concepts, finishes and design ideas for comfortable, attractive spaces.</p></article>
+      <article class="card reveal delay-1"><div class="card-icon">▤</div><h3>Estimation &amp; BOQ</h3><p>Preliminary quantity and cost estimates to support budgeting and project planning.</p></article>
+      <article class="card reveal delay-2"><div class="card-icon">◈</div><h3>Survey &amp; Site Planning</h3><p>Site-oriented planning support, measurements coordination and layout considerations.</p></article>
+      <article class="card reveal"><div class="card-icon">⚒</div><h3>Construction Consultancy</h3><p>Guidance and coordination support through key stages of your construction project.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="viewer">
+  <div class="container">
+    <div class="section-head reveal"><div class="eyebrow">Explore Before You Build</div><h2>Interactive <span class="gold">3D Viewer</span></h2><p>Choose a demo building, then drag to rotate, pinch or scroll to zoom, and inspect the model from every side. These are illustrative concept models, not construction drawings.</p></div>
+    <div class="viewer-wrap reveal">
+      <div class="viewer-toolbar">
+        <div class="model-tabs" role="group" aria-label="Choose demo model">
+          <button class="tab active" data-model="villa">Luxury Villa</button>
+          <button class="tab" data-model="house">Indian G+2 House</button>
+          <button class="tab" data-model="apartment">Apartment Building</button>
+        </div>
+        <div class="model-tabs"><button class="tool-btn" id="autoRotate">⟳ Auto Rotate: Off</button><button class="tool-btn" id="fullscreenBtn">⛶ Fullscreen</button></div>
+      </div>
+      <div class="viewer-stage" id="viewerStage">
+        <canvas id="building3d" aria-label="Interactive 3D building model. Drag to rotate and zoom to inspect."></canvas>
+        <div class="viewer-hint">↔ Drag to rotate · Scroll / pinch to zoom</div>
+        <div class="viewer-controls"><button class="tool-btn" data-view="front">Front</button><button class="tool-btn" data-view="side">Side</button><button class="tool-btn" data-view="back">Back</button><button class="tool-btn" data-view="top">Top</button><button class="tool-btn" id="resetView">Reset View</button></div>
+      </div>
+      <div class="viewer-note"><span><strong id="modelName">Modern Luxury Villa</strong> · Demo concept model</span><span>Use two fingers on mobile to zoom · Tap view buttons for set angles</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section dark-band" id="why">
+  <div class="container">
+    <div class="section-head reveal"><div class="eyebrow">The BRABHIK Approach</div><h2>Why Choose <span class="gold">Us</span></h2><p>Clear communication, considered design and practical coordination at every stage.</p></div>
+    <div class="why-grid">
+      <div class="why-item reveal"><strong>Client-First Planning</strong><p>We begin by understanding your needs, plot and budget expectations.</p></div>
+      <div class="why-item reveal delay-1"><strong>Modern Visualisation</strong><p>3D concepts help you explore design direction before moving ahead.</p></div>
+      <div class="why-item reveal delay-2"><strong>Practical Coordination</strong><p>Organised communication and project support for smoother decisions.</p></div>
+      <div class="why-item reveal delay-3"><strong>Local Understanding</strong><p>Patna-based coordination with attention to local site context.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="process">
+  <div class="container">
+    <div class="section-head reveal"><div class="eyebrow">Simple &amp; Transparent</div><h2>Our Work <span class="gold">Process</span></h2><p>A clear path from your first conversation to project coordination.</p></div>
+    <div class="process">
+      <div class="process-item reveal"><h3>Discuss</h3><p>Share your plot details, requirements, ideas and approximate budget.</p></div>
+      <div class="process-item reveal delay-1"><h3>Plan</h3><p>Review the scope and prepare the suitable planning or design proposal.</p></div>
+      <div class="process-item reveal delay-2"><h3>Visualise</h3><p>Explore drawings, design concepts and 3D views as applicable.</p></div>
+      <div class="process-item reveal delay-3"><h3>Coordinate</h3><p>Move ahead with agreed deliverables and project coordination support.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section dark-band" id="projects">
+  <div class="container">
+    <div class="section-head reveal"><div class="eyebrow">Design Inspiration</div><h2>Projects &amp; <span class="gold">Gallery</span></h2><p>Sample architectural inspiration. Replace these sample images with your own completed projects and authorised photographs.</p></div>
+    <div class="gallery">
+      <div class="project reveal"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=80" alt="Contemporary home exterior concept"><div class="project-label">Modern Residence</div></div>
+      <div class="project reveal delay-1"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=80" alt="Modern interior living room inspiration"><div class="project-label">Interior Spaces</div></div>
+      <div class="project reveal delay-2"><img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=900&q=80" alt="Modern architectural building"><div class="project-label">Architectural Design</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="container contact-grid">
+    <div class="contact-info reveal">
+      <div class="eyebrow">Let's Build Something</div><h2>Start your project <span class="gold">with us.</span></h2>
+      <p>Tell us what you have in mind. Contact our team for an initial discussion about your design or construction requirements.</p>
+      <div class="contact-line"><small>Call / WhatsApp – 1</small><a href="tel:+917063767919">+91 70637 67919</a></div>
+      <div class="contact-line"><small>Call / WhatsApp – 2</small><a href="tel:+918789650939">+91 87896 50939</a></div>
+      <div class="contact-line"><small>Location</small><span>Patna, Bihar, India</span></div>
+      <div class="contact-line"><small>Business Model</small><span>Office &amp; Site Coordination</span></div>
+    </div>
+    <div class="contact-panel reveal delay-1">
+      <h3>Have a project in mind?</h3><p>Send your enquiry directly on WhatsApp. Add your name, location and the service you need.</p>
+      <a class="btn btn-primary" style="width:100%" target="_blank" rel="noopener" href="https://wa.me/917063767919?text=Hello%20BRABHIK%20INFRA%2C%20I%20want%20to%20discuss%20a%20project.">Send WhatsApp Enquiry ↗</a>
+      <p style="font-size:.78rem;margin:16px 0 0">For a quicker response, include plot size, project location and any reference images in your WhatsApp message.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="container footer-row"><span>© <span id="year"></span> BRABHIK INFRA – Infra &amp; Design. All rights reserved.</span><span>Building Dreams. Designing Better. · Patna, Bihar</span></div></footer>
+<a class="whatsapp-float" href="https://wa.me/917063767919?text=Hello%20BRABHIK%20INFRA" target="_blank" rel="noopener" aria-label="Chat with BRABHIK INFRA on WhatsApp">☏ WhatsApp</a>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+  // Mobile navigation
+  const menuBtn=document.getElementById('menuBtn'), navLinks=document.getElementById('navLinks');
+  menuBtn.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',open?'true':'false');menuBtn.textContent=open?'×':'☰';});
+  navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navLinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='☰';}));
+  document.getElementById('year').textContent=new Date().getFullYear();
+
+  // Premium scroll reveal
+  const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');revealObserver.unobserve(entry.target);}}),{threshold:.12});
+  document.querySelectorAll('.reveal:not(.visible)').forEach(el=>revealObserver.observe(el));
+
+  // Interactive Three.js procedural demo models: all geometry is illustrative.
+  (function(){
+    const canvas=document.getElementById('building3d'), stage=document.getElementById('viewerStage');
+    if(!window.THREE){canvas.insertAdjacentHTML('afterend','<p style="padding:20px;color:#e8d4ac">3D viewer needs an internet connection to load its graphics library.</p>');return;}
+    const scene=new THREE.Scene();scene.background=new THREE.Color(0x101010);
+    const camera=new THREE.PerspectiveCamera(42,1,.1,100);camera.position.set(9,7,11);
+    const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:false});renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+    renderer.outputColorSpace=THREE.SRGBColorSpace;
+    const controls=new THREE.OrbitControls(camera,renderer.domElement);controls.enableDamping=true;controls.dampingFactor=.06;controls.minDistance=5;controls.maxDistance=23;controls.maxPolarAngle=Math.PI*.49;controls.target.set(0,1.6,0);
+    scene.add(new THREE.HemisphereLight(0xffe8c0,0x282a34,2.0));
+    const key=new THREE.DirectionalLight(0xffe0ad,3.0);key.position.set(7,12,8);key.castShadow=true;key.shadow.mapSize.set(1024,1024);scene.add(key);
+    const fill=new THREE.DirectionalLight(0x8ca9d5,1.2);fill.position.set(-8,6,-6);scene.add(fill);
+    const floorMat=new THREE.MeshStandardMaterial({color:0x292929,roughness:.88});
+    const floor=new THREE.Mesh(new THREE.PlaneGeometry(40,40),floorMat);floor.rotation.x=-Math.PI/2;floor.position.y=-.03;floor.receiveShadow=true;scene.add(floor);
+    const grid=new THREE.GridHelper(30,30,0x715b35,0x39332a);grid.position.y=-.015;scene.add(grid);
+    const goldMat=new THREE.MeshStandardMaterial({color:0xc49a4b,metalness:.55,roughness:.35});
+    const wallMat=new THREE.MeshStandardMaterial({color:0xd7d0c3,roughness:.82});
+    const darkMat=new THREE.MeshStandardMaterial({color:0x34383d,roughness:.7});
+    const glassMat=new THREE.MeshPhysicalMaterial({color:0x6e9ba8,metalness:.25,roughness:.18,transparent:true,opacity:.78});
+    const woodMat=new THREE.MeshStandardMaterial({color:0x765032,roughness:.7});
+    let building=new THREE.Group();scene.add(building);
+    function box(parent,x,y,z,w,h,d,mat,cast=true){const m=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),mat);m.position.set(x,y+h/2,z);m.castShadow=cast;m.receiveShadow=true;parent.add(m);return m;}
+    function windowUnit(parent,x,y,z,w,h,depth,front=true){box(parent,x,y,z,w,h,depth,glassMat,false);const frame=new THREE.MeshStandardMaterial({color:0x292d31,metalness:.35,roughness:.45});box(parent,x-w/2,y,z,0.045,h,depth+.025,frame,false);box(parent,x+w/2-.045,y,z,.045,h,depth+.025,frame,false);box(parent,x,y+h/2-.025,z,w,.05,depth+.025,frame,false);box(parent,x,y,z-depth/2-.01,.035,h,.035,frame,false);}
+    function clearBuilding(){scene.remove(building);building.traverse(o=>{if(o.geometry)o.geometry.dispose();});building=new THREE.Group();scene.add(building);}
+    function base(w,d){box(building,0,0,0,w,.25,d,darkMat);}
+    function makeVilla(){
+      clearBuilding();base(8,7);
+      box(building,0,.25,0,6.8,2.7,5.8,wallMat);
+      box(building,0,2.95,0,5.8,2.45,4.9,wallMat);
+      // Flat roof slabs and floating canopy
+      box(building,0,5.4,0,6.25,.22,5.35,darkMat);
+      box(building,0,3.05,3.05,7.5,.18,1.0,goldMat);
+      box(building,-1.9,5.55,0,2.7,.18,5.6,darkMat);
+      // Front glazing, entrance and balcony
+      windowUnit(building,-1.55,.75,2.92,2.0,1.65,.08);windowUnit(building,1.35,.75,2.92,2.3,1.65,.08);
+      box(building,.05,.25,3.02,.95,2.05,.14,woodMat);
+      windowUnit(building,-1.3,3.35,2.48,2.25,1.55,.07);windowUnit(building,1.45,3.35,2.48,2.2,1.55,.07);
+      box(building,1.45,3.15,3.15,3.2,.12,1.15,darkMat);
+      // side windows and fins
+      windowUnit(building,3.42,1.0,-.1,.08,1.5,2.1);windowUnit(building,3.42,3.4,-.2,.08,1.35,1.9);
+      for(let i=0;i<5;i++)box(building,-3.05+i*.28,.4,3.02,.07,2.2,.12,goldMat);
+      box(building,0,.25,3.8,2.4,.12,1.1,woodMat);
+    }
+    function makeG2(){
+      clearBuilding();base(7.4,7);
+      for(let level=0;level<3;level++){
+        const y=.25+level*2.45;box(building,0,y,0,6.2,2.35,5.8,wallMat);
+        box(building,0,y+2.28,0,6.6,.17,6.15,darkMat);
+        windowUnit(building,-1.8,y+.52,2.92,1.45,1.25,.07);windowUnit(building,.35,y+.52,2.92,1.45,1.25,.07);
+        if(level===0){box(building,2.15,y,2.97,.95,2.1,.13,woodMat);}
+        else{box(building,1.95,y+.1,3.1,2.2,.12,.85,darkMat);for(let j=0;j<6;j++)box(building,1.0+j*.36,y+.18,3.48,.035,.9,.035,goldMat,false);}
+        windowUnit(building,3.12,y+.55,-.4,.07,1.2,1.55);
+      }
+      // parapet terrace
+      box(building,0,7.6,0,6.5,.22,6.0,goldMat);
+      for(let i=0;i<7;i++)box(building,-2.8+i*.93,7.82,2.85,.045,.65,.045,darkMat,false);
+    }
+    function makeApartment(){
+      clearBuilding();base(9,8);
+      box(building,0,.25,0,7.4,9.0,6.7,wallMat);
+      for(let floorNo=0;floorNo<4;floorNo++){
+        const y=.5+floorNo*2.2;
+        box(building,0,y+1.9,0,7.65,.15,6.95,darkMat);
+        for(let col=0;col<3;col++){
+          const x=-2.45+col*2.45;
+          windowUnit(building,x,y,3.38,1.45,1.45,.07);
+          box(building,x,y-.12,3.8,1.75,.1,.8,goldMat);
+          for(let r=0;r<5;r++)box(building,x-.78+r*.39,y,4.18,.035,.75,.035,darkMat,false);
+        }
+        windowUnit(building,3.72,y+.1,-.8,.07,1.45,1.7);
+        windowUnit(building,-3.72,y+.1,-.8,.07,1.45,1.7);
+      }
+      box(building,0,9.35,0,7.8,.35,7.1,darkMat);
+      box(building,0,.25,3.45,1.5,2.0,.18,woodMat);
+      // rooftop utility block
+      box(building,0,9.7,-.5,2.2,1.0,2.0,wallMat);
+    }
+    const models={villa:{make:makeVilla,name:'Modern Luxury Villa'},house:{make:makeG2,name:'Modern Indian G+2 House'},apartment:{make:makeApartment,name:'Modern Apartment Building'}};
+    let active='villa',auto=false;
+    function chooseModel(id){active=id;models[id].make();document.getElementById('modelName').textContent=models[id].name;document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.model===id));controls.target.set(0,id==='apartment'?4:2,0);camera.position.set(9,id==='apartment'?8:7,11);controls.update();}
+    document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>chooseModel(b.dataset.model)));
+    document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>{
+      const target=controls.target.clone(),dist=camera.position.distanceTo(target);
+      const positions={front:[0,0,1],side:[1,0,0],back:[0,0,-1],top:[0,1,0]};
+      const v=new THREE.Vector3(...positions[b.dataset.view]).multiplyScalar(dist);
+      if(b.dataset.view==='top')v.set(0,dist,0.001);
+      camera.position.copy(target).add(v);controls.update();
+    }));
+    document.getElementById('resetView').addEventListener('click',()=>chooseModel(active));
+    document.getElementById('autoRotate').addEventListener('click',e=>{auto=!auto;controls.autoRotate=auto;controls.autoRotateSpeed=1.25;e.currentTarget.textContent='⟳ Auto Rotate: '+(auto?'On':'Off');});
+    document.getElementById('fullscreenBtn').addEventListener('click',()=>{if(document.fullscreenElement){document.exitFullscreen?.();}else{stage.requestFullscreen?.();}});
+    function resize(){const w=stage.clientWidth,h=stage.clientHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();}
+    new ResizeObserver(resize).observe(stage);resize();chooseModel('villa');
+    function animate(){requestAnimationFrame(animate);controls.update();renderer.render(scene,camera);}animate();
+  })();
+</script>
+</body>
+</html>
